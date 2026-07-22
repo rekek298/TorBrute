@@ -1,0 +1,19 @@
+body { background: #0a0f14; color: #c9d1d9; font-family: 'Segoe UI', sans-serif; margin: 0; display: flex; height: 100vh; }
+#app { display: flex; flex-direction: column; width: 100%; }
+.header { display: flex; justify-content: space-between; align-items: center; padding: 10px; background: #161b22; border-bottom: 1px solid #30363d; }
+h1 { font-size: 18px; color: #58a6ff; margin: 0; }
+.mini-btn { background: #21262d; color: #c9d1d9; border: 1px solid #30363d; padding: 5px 10px; border-radius: 5px; font-size: 12px; }
+
+#captcha-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 100; display: flex; align-items: center; justify-content: center; }
+.captcha-box { background: #161b22; padding: 20px; border-radius: 12px; width: 90%; max-width: 400px; text-align: center; }
+.captcha-box iframe { width: 100%; height: 250px; border: 1px solid #30363d; margin: 15px 0; background: white; }
+
+.controls { padding: 15px; flex: 1; overflow-y: auto; }
+.field { margin-bottom: 15px; }
+.field label { display: block; font-size: 12px; color: #8b949e; margin-bottom: 5px; }
+.field input, .field textarea { width: 100%; background: #0d1117; border: 1px solid #30363d; color: #c9d1d9; padding: 10px; border-radius: 6px; font-family: monospace; }
+.buttons { display: flex; gap: 10px; margin: 15px 0; }
+.green { background: #238636; color: white; border: none; padding: 12px; border-radius: 6px; font-weight: bold; flex: 1; cursor: pointer; }
+.red { background: #da3633; color: white; border: none; padding: 12px; border-radius: 6px; font-weight: bold; flex: 1; cursor: pointer; }
+#log { background: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: 10px; height: 200px; overflow-y: auto; font-family: monospace; font-size: 11px; color: #7ee787; }
+.hidden { display: none !important; }
